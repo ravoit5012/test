@@ -1,0 +1,46 @@
+/* General app layout */
+.app-container {
+  min-height: 100vh;
+  background: #f7f9fc;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+/* Header */
+.app-header {
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Dashboard layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-grid .full-width {
+    grid-column: span 2;
+  }
+}
+
+/* Prompt composer */
+.prompt-box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
